@@ -1,9 +1,9 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-02T07:00:45.428Z",
+  "generatedAt": "2026-12-03T11:42:42.873Z",
   "visibility": "public+private",
   "repoCount": 28,
-  "activeCount": 4,
+  "activeCount": 3,
   "tech": [
     {
       "name": "JavaScript",
@@ -86,14 +86,14 @@
       "projects": 3
     },
     {
-      "name": "CSharp",
-      "score": 3,
-      "projects": 2
-    },
-    {
       "name": "Supabase",
       "score": 3,
       "projects": 1
+    },
+    {
+      "name": "CSharp",
+      "score": 2,
+      "projects": 2
     },
     {
       "name": "Dart",
@@ -207,7 +207,7 @@
         "date": "2026-10-03T19:56:35Z",
         "url": "https://github.com/JOTAGGE/Blue-Sleep/commit/8c2d5d597c5abd9f8ba8bb98b176fc7db2bba4bc"
       },
-      "weight": 2
+      "weight": 1
     },
     {
       "name": "BLUELAB-SITE",
