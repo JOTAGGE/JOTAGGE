@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-03T11:42:42.873Z",
+  "generatedAt": "2026-12-04T18:05:56.189Z",
   "visibility": "public+private",
   "repoCount": 28,
   "activeCount": 3,
@@ -118,6 +118,28 @@
   ],
   "projects": [
     {
+      "name": "SIMULIA",
+      "url": "https://github.com/JOTAGGE/SIMULIA",
+      "description": "Uma plataforma de simulados gerados por ia",
+      "private": true,
+      "pushedAt": "2026-12-04T00:34:26Z",
+      "updatedAt": "2026-11-22T01:51:52Z",
+      "stars": 0,
+      "techs": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "HTML"
+      ],
+      "lastCommit": {
+        "sha": "aabee8f",
+        "message": "Alerta de Feedback",
+        "date": "2026-12-04T00:34:22Z",
+        "url": "https://github.com/JOTAGGE/SIMULIA/commit/aabee8f69ff465c7faed0251629c6b19e8c219cb"
+      },
+      "weight": 3
+    },
+    {
       "name": "METRICA-minimal",
       "url": "https://github.com/JOTAGGE/METRICA-minimal",
       "description": "O aplicativo METRICA agora completo e minimalista",
@@ -138,28 +160,6 @@
         "message": "chore: add VS Code settings for Java build configuration updates",
         "date": "2026-11-25T05:28:18Z",
         "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/0ce428c8d4fff3f90c4e41bcfb41b651d4e66af2"
-      },
-      "weight": 3
-    },
-    {
-      "name": "SIMULIA",
-      "url": "https://github.com/JOTAGGE/SIMULIA",
-      "description": "Uma plataforma de simulados gerados por ia",
-      "private": true,
-      "pushedAt": "2026-11-23T03:02:46Z",
-      "updatedAt": "2026-11-22T01:51:52Z",
-      "stars": 0,
-      "techs": [
-        "Python",
-        "FastAPI",
-        "JavaScript",
-        "HTML"
-      ],
-      "lastCommit": {
-        "sha": "233c077",
-        "message": "refactor: improve model quota bucket grouping and fallback strategy in ai generator",
-        "date": "2026-11-23T03:02:42Z",
-        "url": "https://github.com/JOTAGGE/SIMULIA/commit/233c0770ef928c361c8920c03e334b19c3fa2e36"
       },
       "weight": 3
     },
