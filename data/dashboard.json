@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-04T18:05:56.189Z",
+  "generatedAt": "2026-12-05T18:07:26.453Z",
   "visibility": "public+private",
   "repoCount": 28,
   "activeCount": 3,
@@ -118,6 +118,33 @@
   ],
   "projects": [
     {
+      "name": "JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
+      "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
+      "description": "",
+      "private": true,
+      "pushedAt": "2026-12-04T23:21:07Z",
+      "updatedAt": "2026-10-03T20:34:01Z",
+      "stars": 0,
+      "techs": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Tailwind",
+        "Supabase",
+        "JavaScript",
+        "CSS",
+        "GitHub Actions"
+      ],
+      "lastCommit": {
+        "sha": "1789acd",
+        "message": "blocos de link direto no início",
+        "date": "2026-12-04T23:21:02Z",
+        "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/1789acd422db58ab8319158fd8fc355ea9c65e9e"
+      },
+      "weight": 3
+    },
+    {
       "name": "SIMULIA",
       "url": "https://github.com/JOTAGGE/SIMULIA",
       "description": "Uma plataforma de simulados gerados por ia",
@@ -160,33 +187,6 @@
         "message": "chore: add VS Code settings for Java build configuration updates",
         "date": "2026-11-25T05:28:18Z",
         "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/0ce428c8d4fff3f90c4e41bcfb41b651d4e66af2"
-      },
-      "weight": 3
-    },
-    {
-      "name": "JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
-      "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
-      "description": "",
-      "private": true,
-      "pushedAt": "2026-11-22T17:52:01Z",
-      "updatedAt": "2026-10-03T20:34:01Z",
-      "stars": 0,
-      "techs": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Tailwind",
-        "Supabase",
-        "JavaScript",
-        "CSS",
-        "GitHub Actions"
-      ],
-      "lastCommit": {
-        "sha": "3bb69c3",
-        "message": "4x1 button & layout",
-        "date": "2026-11-22T17:51:57Z",
-        "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/3bb69c3861c4e54925a1e39bfaf70775e3a34adf"
       },
       "weight": 3
     },
@@ -338,7 +338,7 @@
       "url": "https://github.com/JOTAGGE/NOMA-SITE",
       "description": "O site da NOMA",
       "private": true,
-      "pushedAt": "2026-08-29T17:13:52Z",
+      "pushedAt": "2026-12-05T17:29:39Z",
       "updatedAt": "2026-08-29T14:32:31Z",
       "stars": 0,
       "techs": [
