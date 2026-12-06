@@ -1,33 +1,33 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-05T18:07:26.453Z",
+  "generatedAt": "2026-12-06T17:57:50.640Z",
   "visibility": "public+private",
   "repoCount": 28,
-  "activeCount": 3,
+  "activeCount": 4,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 30,
+      "score": 32,
       "projects": 24
     },
     {
       "name": "Node.js",
-      "score": 27,
+      "score": 29,
       "projects": 23
     },
     {
       "name": "CSS",
-      "score": 25,
+      "score": 27,
       "projects": 21
     },
     {
       "name": "React",
-      "score": 22,
+      "score": 24,
       "projects": 20
     },
     {
       "name": "TypeScript",
-      "score": 20,
+      "score": 22,
       "projects": 18
     },
     {
@@ -36,18 +36,18 @@
       "projects": 14
     },
     {
+      "name": "Tailwind",
+      "score": 16,
+      "projects": 12
+    },
+    {
       "name": "Vite",
       "score": 14,
       "projects": 14
     },
     {
-      "name": "Tailwind",
-      "score": 14,
-      "projects": 12
-    },
-    {
       "name": "Next.js",
-      "score": 11,
+      "score": 13,
       "projects": 9
     },
     {
@@ -117,6 +117,31 @@
     }
   ],
   "projects": [
+    {
+      "name": "NOMA-SITE",
+      "url": "https://github.com/JOTAGGE/NOMA-SITE",
+      "description": "O site da NOMA",
+      "private": true,
+      "pushedAt": "2026-12-06T01:20:11Z",
+      "updatedAt": "2026-08-29T14:32:31Z",
+      "stars": 0,
+      "techs": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Tailwind",
+        "JavaScript",
+        "CSS"
+      ],
+      "lastCommit": {
+        "sha": "754af26",
+        "message": "Merge pull request #2 from JOTAGGE/atualizações-fora-da-homologação",
+        "date": "2026-12-06T01:20:11Z",
+        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/754af267ec057fc7c2a5d205dde0d8f45930aad8"
+      },
+      "weight": 3
+    },
     {
       "name": "JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
       "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
@@ -330,31 +355,6 @@
         "message": "Merge pull request #1 from JOTAGGE/fix/review-engine-grounding",
         "date": "2026-09-09T23:21:04Z",
         "url": "https://github.com/JOTAGGE/KOS-app/commit/913778fea3efff452328af11e76b3034d8311b2f"
-      },
-      "weight": 1
-    },
-    {
-      "name": "NOMA-SITE",
-      "url": "https://github.com/JOTAGGE/NOMA-SITE",
-      "description": "O site da NOMA",
-      "private": true,
-      "pushedAt": "2026-12-05T17:29:39Z",
-      "updatedAt": "2026-08-29T14:32:31Z",
-      "stars": 0,
-      "techs": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Tailwind",
-        "JavaScript",
-        "CSS"
-      ],
-      "lastCommit": {
-        "sha": "6dc2ae3",
-        "message": "adicionado modelo 2",
-        "date": "2026-08-29T14:32:04Z",
-        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/6dc2ae350dab260ebd1dc8451987294363e05b9f"
       },
       "weight": 1
     },
