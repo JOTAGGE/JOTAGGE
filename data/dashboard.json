@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-06T17:57:50.640Z",
+  "generatedAt": "2026-12-07T22:58:37.831Z",
   "visibility": "public+private",
   "repoCount": 28,
   "activeCount": 4,
@@ -118,6 +118,52 @@
   ],
   "projects": [
     {
+      "name": "METRICA-minimal",
+      "url": "https://github.com/JOTAGGE/METRICA-minimal",
+      "description": "O aplicativo METRICA agora completo e minimalista",
+      "private": true,
+      "pushedAt": "2026-12-07T00:18:14Z",
+      "updatedAt": "2026-11-25T04:52:57Z",
+      "stars": 0,
+      "techs": [
+        "Node.js",
+        "Firebase",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GitHub Actions"
+      ],
+      "lastCommit": {
+        "sha": "1432996",
+        "message": "Metrica Redesign 2",
+        "date": "2026-12-07T00:18:02Z",
+        "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/1432996b9e2f25b1f229e5cfefb9f0e639b5acc5"
+      },
+      "weight": 3
+    },
+    {
+      "name": "SIMULIA",
+      "url": "https://github.com/JOTAGGE/SIMULIA",
+      "description": "Uma plataforma de simulados gerados por ia",
+      "private": true,
+      "pushedAt": "2026-12-06T21:25:26Z",
+      "updatedAt": "2026-11-22T01:51:52Z",
+      "stars": 0,
+      "techs": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "HTML"
+      ],
+      "lastCommit": {
+        "sha": "64848d3",
+        "message": "redesign",
+        "date": "2026-12-06T21:25:20Z",
+        "url": "https://github.com/JOTAGGE/SIMULIA/commit/64848d3c5cc10ceae994d7f2eeeb62d1fd728567"
+      },
+      "weight": 3
+    },
+    {
       "name": "NOMA-SITE",
       "url": "https://github.com/JOTAGGE/NOMA-SITE",
       "description": "O site da NOMA",
@@ -166,52 +212,6 @@
         "message": "blocos de link direto no início",
         "date": "2026-12-04T23:21:02Z",
         "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/1789acd422db58ab8319158fd8fc355ea9c65e9e"
-      },
-      "weight": 3
-    },
-    {
-      "name": "SIMULIA",
-      "url": "https://github.com/JOTAGGE/SIMULIA",
-      "description": "Uma plataforma de simulados gerados por ia",
-      "private": true,
-      "pushedAt": "2026-12-04T00:34:26Z",
-      "updatedAt": "2026-11-22T01:51:52Z",
-      "stars": 0,
-      "techs": [
-        "Python",
-        "FastAPI",
-        "JavaScript",
-        "HTML"
-      ],
-      "lastCommit": {
-        "sha": "aabee8f",
-        "message": "Alerta de Feedback",
-        "date": "2026-12-04T00:34:22Z",
-        "url": "https://github.com/JOTAGGE/SIMULIA/commit/aabee8f69ff465c7faed0251629c6b19e8c219cb"
-      },
-      "weight": 3
-    },
-    {
-      "name": "METRICA-minimal",
-      "url": "https://github.com/JOTAGGE/METRICA-minimal",
-      "description": "O aplicativo METRICA agora completo e minimalista",
-      "private": true,
-      "pushedAt": "2026-11-25T05:28:23Z",
-      "updatedAt": "2026-11-25T04:52:57Z",
-      "stars": 0,
-      "techs": [
-        "Node.js",
-        "Firebase",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "GitHub Actions"
-      ],
-      "lastCommit": {
-        "sha": "0ce428c",
-        "message": "chore: add VS Code settings for Java build configuration updates",
-        "date": "2026-11-25T05:28:18Z",
-        "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/0ce428c8d4fff3f90c4e41bcfb41b651d4e66af2"
       },
       "weight": 3
     },
