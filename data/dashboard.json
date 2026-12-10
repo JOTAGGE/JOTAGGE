@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-08T21:26:43.122Z",
+  "generatedAt": "2026-12-10T00:10:59.623Z",
   "visibility": "public+private",
   "repoCount": 28,
   "activeCount": 4,
@@ -118,6 +118,31 @@
   ],
   "projects": [
     {
+      "name": "NOMA-SITE",
+      "url": "https://github.com/JOTAGGE/NOMA-SITE",
+      "description": "O site da NOMA",
+      "private": true,
+      "pushedAt": "2026-12-09T23:48:15Z",
+      "updatedAt": "2026-08-29T14:32:31Z",
+      "stars": 0,
+      "techs": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Tailwind",
+        "JavaScript",
+        "CSS"
+      ],
+      "lastCommit": {
+        "sha": "a7f9b04",
+        "message": "feat: add admin dashboard, client portal, payment integration, and internationalization support",
+        "date": "2026-12-09T23:48:09Z",
+        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/a7f9b046ee5e19ca8af07efe63fe5390e1061535"
+      },
+      "weight": 3
+    },
+    {
       "name": "METRICA-minimal",
       "url": "https://github.com/JOTAGGE/METRICA-minimal",
       "description": "O aplicativo METRICA agora completo e minimalista",
@@ -160,31 +185,6 @@
         "message": "redesign",
         "date": "2026-12-06T21:25:20Z",
         "url": "https://github.com/JOTAGGE/SIMULIA/commit/64848d3c5cc10ceae994d7f2eeeb62d1fd728567"
-      },
-      "weight": 3
-    },
-    {
-      "name": "NOMA-SITE",
-      "url": "https://github.com/JOTAGGE/NOMA-SITE",
-      "description": "O site da NOMA",
-      "private": true,
-      "pushedAt": "2026-12-06T01:20:11Z",
-      "updatedAt": "2026-08-29T14:32:31Z",
-      "stars": 0,
-      "techs": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Tailwind",
-        "JavaScript",
-        "CSS"
-      ],
-      "lastCommit": {
-        "sha": "754af26",
-        "message": "Merge pull request #2 from JOTAGGE/atualizações-fora-da-homologação",
-        "date": "2026-12-06T01:20:11Z",
-        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/754af267ec057fc7c2a5d205dde0d8f45930aad8"
       },
       "weight": 3
     },
