@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-10T00:10:59.623Z",
+  "generatedAt": "2026-12-11T02:42:49.017Z",
   "visibility": "public+private",
   "repoCount": 28,
   "activeCount": 4,
@@ -122,7 +122,7 @@
       "url": "https://github.com/JOTAGGE/NOMA-SITE",
       "description": "O site da NOMA",
       "private": true,
-      "pushedAt": "2026-12-09T23:48:15Z",
+      "pushedAt": "2026-12-10T01:49:23Z",
       "updatedAt": "2026-08-29T14:32:31Z",
       "stars": 0,
       "techs": [
@@ -135,10 +135,10 @@
         "CSS"
       ],
       "lastCommit": {
-        "sha": "a7f9b04",
-        "message": "feat: add admin dashboard, client portal, payment integration, and internationalization support",
-        "date": "2026-12-09T23:48:09Z",
-        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/a7f9b046ee5e19ca8af07efe63fe5390e1061535"
+        "sha": "131e9fa",
+        "message": "feat: add client portal, admin cleanup route, and real-time chat modules",
+        "date": "2026-12-10T01:49:17Z",
+        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/131e9fa18b4392b8ff57a18ed00599ff57742b97"
       },
       "weight": 3
     },
