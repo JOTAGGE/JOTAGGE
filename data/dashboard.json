@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-12T02:34:15.919Z",
+  "generatedAt": "2026-12-13T01:15:48.318Z",
   "visibility": "public+private",
   "repoCount": 28,
   "activeCount": 4,
@@ -118,11 +118,33 @@
   ],
   "projects": [
     {
+      "name": "SIMULIA",
+      "url": "https://github.com/JOTAGGE/SIMULIA",
+      "description": "Uma plataforma de simulados gerados por ia",
+      "private": true,
+      "pushedAt": "2026-12-12T20:53:25Z",
+      "updatedAt": "2026-11-22T01:51:52Z",
+      "stars": 0,
+      "techs": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "HTML"
+      ],
+      "lastCommit": {
+        "sha": "033f687",
+        "message": "fix: support .html extension for secret admin route and update vercel routing",
+        "date": "2026-12-12T20:53:20Z",
+        "url": "https://github.com/JOTAGGE/SIMULIA/commit/033f6879c9e6b037f9eb2e696f3d84ada880a9ac"
+      },
+      "weight": 3
+    },
+    {
       "name": "NOMA-SITE",
       "url": "https://github.com/JOTAGGE/NOMA-SITE",
       "description": "O site da NOMA",
       "private": true,
-      "pushedAt": "2026-12-10T01:49:23Z",
+      "pushedAt": "2026-12-12T20:11:40Z",
       "updatedAt": "2026-08-29T14:32:31Z",
       "stars": 0,
       "techs": [
@@ -135,10 +157,10 @@
         "CSS"
       ],
       "lastCommit": {
-        "sha": "131e9fa",
-        "message": "feat: add client portal, admin cleanup route, and real-time chat modules",
-        "date": "2026-12-10T01:49:17Z",
-        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/131e9fa18b4392b8ff57a18ed00599ff57742b97"
+        "sha": "78e5e0a",
+        "message": "feat: add Google Analytics 4 integration and admin settings modules",
+        "date": "2026-12-12T20:11:35Z",
+        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/78e5e0ae642cd6167236ee8606fb36d339f1fea0"
       },
       "weight": 3
     },
@@ -163,28 +185,6 @@
         "message": "Metrica Redesign 2",
         "date": "2026-12-07T00:18:02Z",
         "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/1432996b9e2f25b1f229e5cfefb9f0e639b5acc5"
-      },
-      "weight": 3
-    },
-    {
-      "name": "SIMULIA",
-      "url": "https://github.com/JOTAGGE/SIMULIA",
-      "description": "Uma plataforma de simulados gerados por ia",
-      "private": true,
-      "pushedAt": "2026-12-06T21:25:26Z",
-      "updatedAt": "2026-11-22T01:51:52Z",
-      "stars": 0,
-      "techs": [
-        "Python",
-        "FastAPI",
-        "JavaScript",
-        "HTML"
-      ],
-      "lastCommit": {
-        "sha": "64848d3",
-        "message": "redesign",
-        "date": "2026-12-06T21:25:20Z",
-        "url": "https://github.com/JOTAGGE/SIMULIA/commit/64848d3c5cc10ceae994d7f2eeeb62d1fd728567"
       },
       "weight": 3
     },
