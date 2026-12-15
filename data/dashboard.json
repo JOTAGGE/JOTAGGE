@@ -1,19 +1,19 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-14T01:03:54.597Z",
+  "generatedAt": "2026-12-15T06:46:56.802Z",
   "visibility": "public+private",
-  "repoCount": 28,
-  "activeCount": 4,
+  "repoCount": 29,
+  "activeCount": 5,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 32,
-      "projects": 24
+      "score": 35,
+      "projects": 25
     },
     {
       "name": "Node.js",
-      "score": 29,
-      "projects": 23
+      "score": 32,
+      "projects": 24
     },
     {
       "name": "CSS",
@@ -32,8 +32,8 @@
     },
     {
       "name": "HTML",
-      "score": 18,
-      "projects": 14
+      "score": 21,
+      "projects": 15
     },
     {
       "name": "Tailwind",
@@ -118,24 +118,29 @@
   ],
   "projects": [
     {
-      "name": "SIMULIA",
-      "url": "https://github.com/JOTAGGE/SIMULIA",
-      "description": "Uma plataforma de simulados gerados por ia",
+      "name": "JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
+      "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
+      "description": "",
       "private": true,
-      "pushedAt": "2026-12-12T20:53:25Z",
-      "updatedAt": "2026-11-22T01:51:52Z",
+      "pushedAt": "2026-12-15T01:30:16Z",
+      "updatedAt": "2026-10-03T20:34:01Z",
       "stars": 0,
       "techs": [
-        "Python",
-        "FastAPI",
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Tailwind",
+        "Supabase",
         "JavaScript",
-        "HTML"
+        "CSS",
+        "GitHub Actions"
       ],
       "lastCommit": {
-        "sha": "033f687",
-        "message": "fix: support .html extension for secret admin route and update vercel routing",
-        "date": "2026-12-12T20:53:20Z",
-        "url": "https://github.com/JOTAGGE/SIMULIA/commit/033f6879c9e6b037f9eb2e696f3d84ada880a9ac"
+        "sha": "5ae8967",
+        "message": "feat: add admin authentication API route and configure secure CSP headers",
+        "date": "2026-12-15T01:30:11Z",
+        "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/5ae89670973afc299839fd5297c0dca3f491b40d"
       },
       "weight": 3
     },
@@ -144,7 +149,7 @@
       "url": "https://github.com/JOTAGGE/NOMA-SITE",
       "description": "O site da NOMA",
       "private": true,
-      "pushedAt": "2026-12-12T20:11:40Z",
+      "pushedAt": "2026-12-15T01:02:53Z",
       "updatedAt": "2026-08-29T14:32:31Z",
       "stars": 0,
       "techs": [
@@ -157,10 +162,53 @@
         "CSS"
       ],
       "lastCommit": {
-        "sha": "78e5e0a",
-        "message": "feat: add Google Analytics 4 integration and admin settings modules",
-        "date": "2026-12-12T20:11:35Z",
-        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/78e5e0ae642cd6167236ee8606fb36d339f1fea0"
+        "sha": "c31b526",
+        "message": "feat: add admin authentication APIs and control dashboard components",
+        "date": "2026-12-15T01:02:48Z",
+        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/c31b526f7121e09588fcb41181e6ac3ce7615546"
+      },
+      "weight": 3
+    },
+    {
+      "name": "SIMULIA",
+      "url": "https://github.com/JOTAGGE/SIMULIA",
+      "description": "Uma plataforma de simulados gerados por ia",
+      "private": true,
+      "pushedAt": "2026-12-15T00:56:09Z",
+      "updatedAt": "2026-11-22T01:51:52Z",
+      "stars": 0,
+      "techs": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "HTML"
+      ],
+      "lastCommit": {
+        "sha": "d68c7ec",
+        "message": "feat: allow admin ops panel embedding via iframe for authorized hub origin",
+        "date": "2026-12-15T00:56:03Z",
+        "url": "https://github.com/JOTAGGE/SIMULIA/commit/d68c7ec219a6aba9abe5a04b84843b68d7a603e9"
+      },
+      "weight": 3
+    },
+    {
+      "name": "Fluffy-Bubble-Central",
+      "url": "https://github.com/JOTAGGE/Fluffy-Bubble-Central",
+      "description": "",
+      "private": true,
+      "pushedAt": "2026-12-15T00:46:34Z",
+      "updatedAt": "2026-12-15T00:04:33Z",
+      "stars": 0,
+      "techs": [
+        "Node.js",
+        "JavaScript",
+        "HTML"
+      ],
+      "lastCommit": {
+        "sha": "d11a022",
+        "message": "feat: add backend authentication and Redis cloud sync for admins",
+        "date": "2026-12-15T00:46:29Z",
+        "url": "https://github.com/JOTAGGE/Fluffy-Bubble-Central/commit/d11a022869fb51aaf7a907d4e7063810396795f8"
       },
       "weight": 3
     },
@@ -185,33 +233,6 @@
         "message": "Metrica Redesign 2",
         "date": "2026-12-07T00:18:02Z",
         "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/1432996b9e2f25b1f229e5cfefb9f0e639b5acc5"
-      },
-      "weight": 3
-    },
-    {
-      "name": "JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
-      "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
-      "description": "",
-      "private": true,
-      "pushedAt": "2026-12-04T23:21:07Z",
-      "updatedAt": "2026-10-03T20:34:01Z",
-      "stars": 0,
-      "techs": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Tailwind",
-        "Supabase",
-        "JavaScript",
-        "CSS",
-        "GitHub Actions"
-      ],
-      "lastCommit": {
-        "sha": "1789acd",
-        "message": "blocos de link direto no início",
-        "date": "2026-12-04T23:21:02Z",
-        "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/1789acd422db58ab8319158fd8fc355ea9c65e9e"
       },
       "weight": 3
     },
