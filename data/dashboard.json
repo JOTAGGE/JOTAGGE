@@ -1,14 +1,14 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-15T06:46:56.802Z",
+  "generatedAt": "2026-12-16T04:23:41.696Z",
   "visibility": "public+private",
-  "repoCount": 29,
-  "activeCount": 5,
+  "repoCount": 30,
+  "activeCount": 6,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 35,
-      "projects": 25
+      "score": 38,
+      "projects": 26
     },
     {
       "name": "Node.js",
@@ -17,8 +17,8 @@
     },
     {
       "name": "CSS",
-      "score": 27,
-      "projects": 21
+      "score": 30,
+      "projects": 22
     },
     {
       "name": "React",
@@ -26,14 +26,14 @@
       "projects": 20
     },
     {
+      "name": "HTML",
+      "score": 24,
+      "projects": 16
+    },
+    {
       "name": "TypeScript",
       "score": 22,
       "projects": 18
-    },
-    {
-      "name": "HTML",
-      "score": 21,
-      "projects": 15
     },
     {
       "name": "Tailwind",
@@ -118,11 +118,56 @@
   ],
   "projects": [
     {
+      "name": "METRICA-minimal",
+      "url": "https://github.com/JOTAGGE/METRICA-minimal",
+      "description": "O aplicativo METRICA agora completo e minimalista",
+      "private": true,
+      "pushedAt": "2026-12-16T02:53:42Z",
+      "updatedAt": "2026-11-25T04:52:57Z",
+      "stars": 0,
+      "techs": [
+        "Node.js",
+        "Firebase",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GitHub Actions"
+      ],
+      "lastCommit": {
+        "sha": "fb009ba",
+        "message": "feat: add global hidden attribute style rule to styles.css",
+        "date": "2026-12-16T02:53:37Z",
+        "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/fb009baff5298e21f5c4285e5a068572df16e83a"
+      },
+      "weight": 3
+    },
+    {
+      "name": "GERMANA-PWA",
+      "url": "https://github.com/JOTAGGE/GERMANA-PWA",
+      "description": "",
+      "private": true,
+      "pushedAt": "2026-12-16T02:44:21Z",
+      "updatedAt": "2026-12-16T02:20:53Z",
+      "stars": 0,
+      "techs": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "lastCommit": {
+        "sha": "b5833b5",
+        "message": "feat: add Vercel configuration for PWA caching and security headers",
+        "date": "2026-12-16T02:44:14Z",
+        "url": "https://github.com/JOTAGGE/GERMANA-PWA/commit/b5833b5fa954eb10f9e79f9640de2d918a01ae80"
+      },
+      "weight": 3
+    },
+    {
       "name": "JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
       "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
       "description": "",
       "private": true,
-      "pushedAt": "2026-12-15T01:30:16Z",
+      "pushedAt": "2026-12-15T23:15:54Z",
       "updatedAt": "2026-10-03T20:34:01Z",
       "stars": 0,
       "techs": [
@@ -137,10 +182,32 @@
         "GitHub Actions"
       ],
       "lastCommit": {
-        "sha": "5ae8967",
-        "message": "feat: add admin authentication API route and configure secure CSP headers",
-        "date": "2026-12-15T01:30:11Z",
-        "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/5ae89670973afc299839fd5297c0dca3f491b40d"
+        "sha": "765b7d5",
+        "message": "feat: add Christmas tree modal component with 3D canvas and audio synthesizer",
+        "date": "2026-12-15T23:15:48Z",
+        "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/765b7d505db7c1297f8d6d13e6cf91ec339ddb5c"
+      },
+      "weight": 3
+    },
+    {
+      "name": "SIMULIA",
+      "url": "https://github.com/JOTAGGE/SIMULIA",
+      "description": "Uma plataforma de simulados gerados por ia",
+      "private": true,
+      "pushedAt": "2026-12-15T23:12:13Z",
+      "updatedAt": "2026-11-22T01:51:52Z",
+      "stars": 0,
+      "techs": [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "HTML"
+      ],
+      "lastCommit": {
+        "sha": "cb209c1",
+        "message": "feat: add favicon and configure asset caching and CORS headers",
+        "date": "2026-12-15T23:12:05Z",
+        "url": "https://github.com/JOTAGGE/SIMULIA/commit/cb209c1d6b3c76b1b4a644eb198eb0c07b907afa"
       },
       "weight": 3
     },
@@ -149,7 +216,7 @@
       "url": "https://github.com/JOTAGGE/NOMA-SITE",
       "description": "O site da NOMA",
       "private": true,
-      "pushedAt": "2026-12-15T01:02:53Z",
+      "pushedAt": "2026-12-15T20:54:34Z",
       "updatedAt": "2026-08-29T14:32:31Z",
       "stars": 0,
       "techs": [
@@ -162,32 +229,10 @@
         "CSS"
       ],
       "lastCommit": {
-        "sha": "c31b526",
-        "message": "feat: add admin authentication APIs and control dashboard components",
-        "date": "2026-12-15T01:02:48Z",
-        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/c31b526f7121e09588fcb41181e6ac3ce7615546"
-      },
-      "weight": 3
-    },
-    {
-      "name": "SIMULIA",
-      "url": "https://github.com/JOTAGGE/SIMULIA",
-      "description": "Uma plataforma de simulados gerados por ia",
-      "private": true,
-      "pushedAt": "2026-12-15T00:56:09Z",
-      "updatedAt": "2026-11-22T01:51:52Z",
-      "stars": 0,
-      "techs": [
-        "Python",
-        "FastAPI",
-        "JavaScript",
-        "HTML"
-      ],
-      "lastCommit": {
-        "sha": "d68c7ec",
-        "message": "feat: allow admin ops panel embedding via iframe for authorized hub origin",
-        "date": "2026-12-15T00:56:03Z",
-        "url": "https://github.com/JOTAGGE/SIMULIA/commit/d68c7ec219a6aba9abe5a04b84843b68d7a603e9"
+        "sha": "0ec89d2",
+        "message": "feat: add About page, BlueProductMark, and Footer components",
+        "date": "2026-12-15T20:54:29Z",
+        "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/0ec89d25565afd1edff27f92b8fe8bb0237a3164"
       },
       "weight": 3
     },
@@ -209,30 +254,6 @@
         "message": "feat: add backend authentication and Redis cloud sync for admins",
         "date": "2026-12-15T00:46:29Z",
         "url": "https://github.com/JOTAGGE/Fluffy-Bubble-Central/commit/d11a022869fb51aaf7a907d4e7063810396795f8"
-      },
-      "weight": 3
-    },
-    {
-      "name": "METRICA-minimal",
-      "url": "https://github.com/JOTAGGE/METRICA-minimal",
-      "description": "O aplicativo METRICA agora completo e minimalista",
-      "private": true,
-      "pushedAt": "2026-12-07T00:18:14Z",
-      "updatedAt": "2026-11-25T04:52:57Z",
-      "stars": 0,
-      "techs": [
-        "Node.js",
-        "Firebase",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "GitHub Actions"
-      ],
-      "lastCommit": {
-        "sha": "1432996",
-        "message": "Metrica Redesign 2",
-        "date": "2026-12-07T00:18:02Z",
-        "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/1432996b9e2f25b1f229e5cfefb9f0e639b5acc5"
       },
       "weight": 3
     },
