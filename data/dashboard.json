@@ -1,18 +1,18 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-16T19:30:10.357Z",
+  "generatedAt": "2026-12-17T15:52:24.135Z",
   "visibility": "public+private",
   "repoCount": 30,
-  "activeCount": 6,
+  "activeCount": 7,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 38,
+      "score": 40,
       "projects": 26
     },
     {
       "name": "Node.js",
-      "score": 32,
+      "score": 34,
       "projects": 24
     },
     {
@@ -21,9 +21,9 @@
       "projects": 22
     },
     {
-      "name": "React",
+      "name": "TypeScript",
       "score": 24,
-      "projects": 20
+      "projects": 18
     },
     {
       "name": "HTML",
@@ -31,9 +31,9 @@
       "projects": 16
     },
     {
-      "name": "TypeScript",
-      "score": 22,
-      "projects": 18
+      "name": "React",
+      "score": 23,
+      "projects": 19
     },
     {
       "name": "Tailwind",
@@ -81,11 +81,6 @@
       "projects": 2
     },
     {
-      "name": "Express",
-      "score": 3,
-      "projects": 3
-    },
-    {
       "name": "Supabase",
       "score": 3,
       "projects": 1
@@ -106,6 +101,11 @@
       "projects": 2
     },
     {
+      "name": "Express",
+      "score": 2,
+      "projects": 2
+    },
+    {
       "name": "Flutter",
       "score": 2,
       "projects": 2
@@ -117,6 +117,27 @@
     }
   ],
   "projects": [
+    {
+      "name": "bitchord-lossless-extension",
+      "url": "https://github.com/JOTAGGE/bitchord-lossless-extension",
+      "description": "",
+      "private": true,
+      "pushedAt": "2026-12-17T01:51:35Z",
+      "updatedAt": "2026-12-17T01:54:22Z",
+      "stars": 0,
+      "techs": [
+        "TypeScript",
+        "Node.js",
+        "JavaScript"
+      ],
+      "lastCommit": {
+        "sha": "d1f07c4",
+        "message": "Initial commit",
+        "date": "2026-12-17T01:51:34Z",
+        "url": "https://github.com/JOTAGGE/bitchord-lossless-extension/commit/d1f07c460b159cd18de3ee3ab5721aa877bdf9ce"
+      },
+      "weight": 3
+    },
     {
       "name": "METRICA-minimal",
       "url": "https://github.com/JOTAGGE/METRICA-minimal",
@@ -829,29 +850,6 @@
         "message": "Protótipo inicial rodando",
         "date": "2025-08-18T17:55:59Z",
         "url": "https://github.com/JOTAGGE/Germana-Corpo-Ativo/commit/d4ff55ce1d505832944139b6f0f5e729e0927467"
-      },
-      "weight": 1
-    },
-    {
-      "name": "Equipe-Glasgow-PDM",
-      "url": "https://github.com/JOTAGGE/Equipe-Glasgow-PDM",
-      "description": "Projeto final de Programação Para Dispositivos.",
-      "private": false,
-      "pushedAt": "2025-06-10T21:29:11Z",
-      "updatedAt": "2026-09-01T00:35:25Z",
-      "stars": 0,
-      "techs": [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Express",
-        "JavaScript"
-      ],
-      "lastCommit": {
-        "sha": "575beba",
-        "message": "Update README.md",
-        "date": "2025-06-10T21:29:11Z",
-        "url": "https://github.com/JOTAGGE/Equipe-Glasgow-PDM/commit/575beba782fe314b88423e630ef7fa0cb4cdf3fc"
       },
       "weight": 1
     }
