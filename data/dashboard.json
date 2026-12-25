@@ -1,49 +1,49 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-24T16:36:10.731Z",
+  "generatedAt": "2026-12-25T16:39:56.946Z",
   "visibility": "public+private",
   "repoCount": 30,
-  "activeCount": 7,
+  "activeCount": 8,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 40,
+      "score": 42,
       "projects": 26
     },
     {
       "name": "Node.js",
-      "score": 34,
+      "score": 36,
       "projects": 24
     },
     {
       "name": "CSS",
-      "score": 30,
+      "score": 32,
       "projects": 22
     },
     {
       "name": "TypeScript",
-      "score": 24,
-      "projects": 18
+      "score": 27,
+      "projects": 19
     },
     {
       "name": "HTML",
-      "score": 24,
+      "score": 26,
       "projects": 16
     },
     {
       "name": "React",
-      "score": 23,
+      "score": 25,
       "projects": 19
     },
     {
-      "name": "Tailwind",
+      "name": "Vite",
       "score": 16,
-      "projects": 12
+      "projects": 14
     },
     {
-      "name": "Vite",
-      "score": 14,
-      "projects": 14
+      "name": "Tailwind",
+      "score": 15,
+      "projects": 11
     },
     {
       "name": "Next.js",
@@ -61,6 +61,11 @@
       "projects": 5
     },
     {
+      "name": "Firebase",
+      "score": 7,
+      "projects": 3
+    },
+    {
       "name": "FastAPI",
       "score": 6,
       "projects": 4
@@ -74,11 +79,6 @@
       "name": "Java",
       "score": 4,
       "projects": 4
-    },
-    {
-      "name": "Firebase",
-      "score": 4,
-      "projects": 2
     },
     {
       "name": "Supabase",
@@ -118,6 +118,56 @@
   ],
   "projects": [
     {
+      "name": "Wiki-",
+      "url": "https://github.com/JOTAGGE/Wiki-",
+      "description": "",
+      "private": true,
+      "pushedAt": "2026-12-25T14:57:59Z",
+      "updatedAt": "2026-12-25T10:10:09Z",
+      "stars": 0,
+      "techs": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Vite",
+        "Firebase",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "lastCommit": {
+        "sha": "7622e0b",
+        "message": "feat: add stremia-sync serverless endpoint and initial App.tsx implementation",
+        "date": "2026-12-25T14:57:51Z",
+        "url": "https://github.com/JOTAGGE/Wiki-/commit/7622e0b20de9defc90e656a2401f502fd8604df9"
+      },
+      "weight": 3
+    },
+    {
+      "name": "METRICA-minimal",
+      "url": "https://github.com/JOTAGGE/METRICA-minimal",
+      "description": "O aplicativo METRICA agora completo e minimalista",
+      "private": true,
+      "pushedAt": "2026-12-24T23:37:48Z",
+      "updatedAt": "2026-11-25T04:52:57Z",
+      "stars": 0,
+      "techs": [
+        "Node.js",
+        "Firebase",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GitHub Actions"
+      ],
+      "lastCommit": {
+        "sha": "21cf618",
+        "message": "feat: add modular structure and build script for web deployment and metrics tracking",
+        "date": "2026-12-24T23:37:42Z",
+        "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/21cf6188a00b4ba0713163b8e70316662c21f577"
+      },
+      "weight": 3
+    },
+    {
       "name": "bitchord-lossless-extension",
       "url": "https://github.com/JOTAGGE/bitchord-lossless-extension",
       "description": "",
@@ -135,30 +185,6 @@
         "message": "Initial commit",
         "date": "2026-12-17T01:51:34Z",
         "url": "https://github.com/JOTAGGE/bitchord-lossless-extension/commit/d1f07c460b159cd18de3ee3ab5721aa877bdf9ce"
-      },
-      "weight": 3
-    },
-    {
-      "name": "METRICA-minimal",
-      "url": "https://github.com/JOTAGGE/METRICA-minimal",
-      "description": "O aplicativo METRICA agora completo e minimalista",
-      "private": true,
-      "pushedAt": "2026-12-16T02:53:42Z",
-      "updatedAt": "2026-11-25T04:52:57Z",
-      "stars": 0,
-      "techs": [
-        "Node.js",
-        "Firebase",
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "GitHub Actions"
-      ],
-      "lastCommit": {
-        "sha": "fb009ba",
-        "message": "feat: add global hidden attribute style rule to styles.css",
-        "date": "2026-12-16T02:53:37Z",
-        "url": "https://github.com/JOTAGGE/METRICA-minimal/commit/fb009baff5298e21f5c4285e5a068572df16e83a"
       },
       "weight": 3
     },
@@ -825,31 +851,6 @@
         "message": "quase lá index.js",
         "date": "2026-02-22T16:23:14Z",
         "url": "https://github.com/JOTAGGE/google-mcp-server/commit/217a7b3714da59db7d097f77b3bd5f59de4bb6cc"
-      },
-      "weight": 1
-    },
-    {
-      "name": "Germana-Corpo-Ativo",
-      "url": "https://github.com/JOTAGGE/Germana-Corpo-Ativo",
-      "description": "Site",
-      "private": false,
-      "pushedAt": "2025-08-18T17:56:08Z",
-      "updatedAt": "2026-02-26T14:25:38Z",
-      "stars": 0,
-      "techs": [
-        "React",
-        "Node.js",
-        "Vite",
-        "Tailwind",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "lastCommit": {
-        "sha": "d4ff55c",
-        "message": "Protótipo inicial rodando",
-        "date": "2025-08-18T17:55:59Z",
-        "url": "https://github.com/JOTAGGE/Germana-Corpo-Ativo/commit/d4ff55ce1d505832944139b6f0f5e729e0927467"
       },
       "weight": 1
     }
