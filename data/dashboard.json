@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-25T16:39:56.946Z",
+  "generatedAt": "2026-12-26T15:45:05.138Z",
   "visibility": "public+private",
   "repoCount": 30,
   "activeCount": 8,
@@ -122,7 +122,7 @@
       "url": "https://github.com/JOTAGGE/Wiki-",
       "description": "",
       "private": true,
-      "pushedAt": "2026-12-25T14:57:59Z",
+      "pushedAt": "2026-12-25T19:52:46Z",
       "updatedAt": "2026-12-25T10:10:09Z",
       "stars": 0,
       "techs": [
@@ -136,10 +136,10 @@
         "CSS"
       ],
       "lastCommit": {
-        "sha": "7622e0b",
-        "message": "feat: add stremia-sync serverless endpoint and initial App.tsx implementation",
-        "date": "2026-12-25T14:57:51Z",
-        "url": "https://github.com/JOTAGGE/Wiki-/commit/7622e0b20de9defc90e656a2401f502fd8604df9"
+        "sha": "d23f9b8",
+        "message": "feat: add social features, user profiles, and update firestore security rules",
+        "date": "2026-12-25T19:52:40Z",
+        "url": "https://github.com/JOTAGGE/Wiki-/commit/d23f9b854d4f0245fee8019e7f5de0b3a36a8461"
       },
       "weight": 3
     },
