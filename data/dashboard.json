@@ -1,18 +1,18 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-28T20:08:06.062Z",
+  "generatedAt": "2026-12-29T17:22:07.619Z",
   "visibility": "public+private",
   "repoCount": 30,
   "activeCount": 8,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 42,
+      "score": 41,
       "projects": 26
     },
     {
       "name": "Node.js",
-      "score": 36,
+      "score": 35,
       "projects": 24
     },
     {
@@ -26,14 +26,14 @@
       "projects": 19
     },
     {
-      "name": "HTML",
-      "score": 26,
-      "projects": 16
-    },
-    {
       "name": "React",
       "score": 25,
       "projects": 19
+    },
+    {
+      "name": "HTML",
+      "score": 25,
+      "projects": 16
     },
     {
       "name": "Vite",
@@ -302,7 +302,7 @@
         "date": "2026-12-15T00:46:29Z",
         "url": "https://github.com/JOTAGGE/Fluffy-Bubble-Central/commit/d11a022869fb51aaf7a907d4e7063810396795f8"
       },
-      "weight": 3
+      "weight": 2
     },
     {
       "name": "Blue-Sleep",
