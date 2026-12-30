@@ -1,38 +1,38 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-29T17:22:07.619Z",
+  "generatedAt": "2026-12-30T19:58:37.733Z",
   "visibility": "public+private",
   "repoCount": 30,
   "activeCount": 8,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 41,
+      "score": 37,
       "projects": 26
     },
     {
       "name": "Node.js",
-      "score": 35,
+      "score": 33,
       "projects": 24
     },
     {
       "name": "CSS",
-      "score": 32,
+      "score": 29,
       "projects": 22
     },
     {
       "name": "TypeScript",
-      "score": 27,
+      "score": 25,
       "projects": 19
     },
     {
       "name": "React",
-      "score": 25,
+      "score": 23,
       "projects": 19
     },
     {
       "name": "HTML",
-      "score": 25,
+      "score": 23,
       "projects": 16
     },
     {
@@ -42,23 +42,18 @@
     },
     {
       "name": "Tailwind",
-      "score": 15,
+      "score": 13,
       "projects": 11
     },
     {
       "name": "Next.js",
-      "score": 13,
+      "score": 11,
       "projects": 9
     },
     {
       "name": "GitHub Actions",
-      "score": 8,
-      "projects": 4
-    },
-    {
-      "name": "Python",
       "score": 7,
-      "projects": 5
+      "projects": 4
     },
     {
       "name": "Firebase",
@@ -66,9 +61,9 @@
       "projects": 3
     },
     {
-      "name": "FastAPI",
+      "name": "Python",
       "score": 6,
-      "projects": 4
+      "projects": 5
     },
     {
       "name": "Shell",
@@ -76,14 +71,14 @@
       "projects": 5
     },
     {
-      "name": "Java",
-      "score": 4,
+      "name": "FastAPI",
+      "score": 5,
       "projects": 4
     },
     {
-      "name": "Supabase",
-      "score": 3,
-      "projects": 1
+      "name": "Java",
+      "score": 4,
+      "projects": 4
     },
     {
       "name": "CSharp",
@@ -109,6 +104,11 @@
       "name": "Flutter",
       "score": 2,
       "projects": 2
+    },
+    {
+      "name": "Supabase",
+      "score": 2,
+      "projects": 1
     },
     {
       "name": "Prisma",
@@ -207,7 +207,7 @@
         "date": "2026-12-16T02:44:14Z",
         "url": "https://github.com/JOTAGGE/GERMANA-PWA/commit/b5833b5fa954eb10f9e79f9640de2d918a01ae80"
       },
-      "weight": 3
+      "weight": 2
     },
     {
       "name": "JOTTAGGE-DIGITAL-ARCHIVE-v1.0",
@@ -234,7 +234,7 @@
         "date": "2026-12-15T23:15:48Z",
         "url": "https://github.com/JOTAGGE/JOTTAGGE-DIGITAL-ARCHIVE-v1.0/commit/765b7d505db7c1297f8d6d13e6cf91ec339ddb5c"
       },
-      "weight": 3
+      "weight": 2
     },
     {
       "name": "SIMULIA",
@@ -256,7 +256,7 @@
         "date": "2026-12-15T23:12:05Z",
         "url": "https://github.com/JOTAGGE/SIMULIA/commit/cb209c1d6b3c76b1b4a644eb198eb0c07b907afa"
       },
-      "weight": 3
+      "weight": 2
     },
     {
       "name": "NOMA-SITE",
@@ -281,7 +281,7 @@
         "date": "2026-12-15T20:54:29Z",
         "url": "https://github.com/JOTAGGE/NOMA-SITE/commit/0ec89d25565afd1edff27f92b8fe8bb0237a3164"
       },
-      "weight": 3
+      "weight": 2
     },
     {
       "name": "Fluffy-Bubble-Central",
