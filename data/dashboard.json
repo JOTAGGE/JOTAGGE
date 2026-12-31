@@ -1,49 +1,49 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-30T19:58:37.733Z",
+  "generatedAt": "2026-12-31T17:18:41.279Z",
   "visibility": "public+private",
   "repoCount": 30,
-  "activeCount": 8,
+  "activeCount": 9,
   "tech": [
     {
       "name": "JavaScript",
-      "score": 37,
+      "score": 38,
       "projects": 26
     },
     {
       "name": "Node.js",
-      "score": 33,
+      "score": 34,
       "projects": 24
     },
     {
       "name": "CSS",
-      "score": 29,
-      "projects": 22
+      "score": 32,
+      "projects": 23
     },
     {
       "name": "TypeScript",
-      "score": 25,
-      "projects": 19
+      "score": 27,
+      "projects": 20
     },
     {
       "name": "React",
-      "score": 23,
-      "projects": 19
+      "score": 26,
+      "projects": 20
     },
     {
       "name": "HTML",
-      "score": 23,
-      "projects": 16
+      "score": 26,
+      "projects": 17
     },
     {
       "name": "Vite",
-      "score": 16,
-      "projects": 14
+      "score": 19,
+      "projects": 15
     },
     {
       "name": "Tailwind",
-      "score": 13,
-      "projects": 11
+      "score": 16,
+      "projects": 12
     },
     {
       "name": "Next.js",
@@ -52,17 +52,17 @@
     },
     {
       "name": "GitHub Actions",
-      "score": 7,
-      "projects": 4
+      "score": 10,
+      "projects": 5
     },
     {
       "name": "Firebase",
-      "score": 7,
-      "projects": 3
+      "score": 10,
+      "projects": 4
     },
     {
-      "name": "Python",
-      "score": 6,
+      "name": "Java",
+      "score": 7,
       "projects": 5
     },
     {
@@ -71,14 +71,14 @@
       "projects": 5
     },
     {
-      "name": "FastAPI",
+      "name": "Python",
       "score": 5,
       "projects": 4
     },
     {
-      "name": "Java",
+      "name": "FastAPI",
       "score": 4,
-      "projects": 4
+      "projects": 3
     },
     {
       "name": "CSharp",
@@ -117,6 +117,35 @@
     }
   ],
   "projects": [
+    {
+      "name": "ai-companion",
+      "url": "https://github.com/JOTAGGE/ai-companion",
+      "description": "",
+      "private": true,
+      "pushedAt": "2026-12-31T16:59:23Z",
+      "updatedAt": "2026-12-31T06:39:39Z",
+      "stars": 0,
+      "techs": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Vite",
+        "Tailwind",
+        "Firebase",
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "GitHub Actions"
+      ],
+      "lastCommit": {
+        "sha": "9036a85",
+        "message": "feat(v3.0.0): Living World Engine (away-time simulation, 2s parallel AlarmManager pre-arming, organic online/offline & reposts)",
+        "date": "2026-12-31T16:59:16Z",
+        "url": "https://github.com/JOTAGGE/ai-companion/commit/9036a85311feaac6782ac9de7464780f0f45e812"
+      },
+      "weight": 3
+    },
     {
       "name": "Wiki-",
       "url": "https://github.com/JOTAGGE/Wiki-",
@@ -186,7 +215,7 @@
         "date": "2026-12-17T01:51:34Z",
         "url": "https://github.com/JOTAGGE/bitchord-lossless-extension/commit/d1f07c460b159cd18de3ee3ab5721aa877bdf9ce"
       },
-      "weight": 3
+      "weight": 2
     },
     {
       "name": "GERMANA-PWA",
@@ -829,28 +858,6 @@
         "message": "Atualização e rebranding",
         "date": "2026-03-03T19:52:15Z",
         "url": "https://github.com/JOTAGGE/Bluewhite_site/commit/1da914a5b44f195cf2dd43685ffdb3a9e6f440ef"
-      },
-      "weight": 1
-    },
-    {
-      "name": "google-mcp-server",
-      "url": "https://github.com/JOTAGGE/google-mcp-server",
-      "description": "",
-      "private": true,
-      "pushedAt": "2026-02-22T16:23:28Z",
-      "updatedAt": "2026-02-22T16:23:31Z",
-      "stars": 0,
-      "techs": [
-        "Node.js",
-        "Python",
-        "FastAPI",
-        "JavaScript"
-      ],
-      "lastCommit": {
-        "sha": "217a7b3",
-        "message": "quase lá index.js",
-        "date": "2026-02-22T16:23:14Z",
-        "url": "https://github.com/JOTAGGE/google-mcp-server/commit/217a7b3714da59db7d097f77b3bd5f59de4bb6cc"
       },
       "weight": 1
     }
