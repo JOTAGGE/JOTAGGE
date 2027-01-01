@@ -1,6 +1,6 @@
 {
   "username": "JOTAGGE",
-  "generatedAt": "2026-12-31T17:18:41.279Z",
+  "generatedAt": "2027-01-01T17:33:16.089Z",
   "visibility": "public+private",
   "repoCount": 30,
   "activeCount": 9,
@@ -122,7 +122,7 @@
       "url": "https://github.com/JOTAGGE/ai-companion",
       "description": "",
       "private": true,
-      "pushedAt": "2026-12-31T16:59:23Z",
+      "pushedAt": "2026-12-31T17:31:38Z",
       "updatedAt": "2026-12-31T06:39:39Z",
       "stars": 0,
       "techs": [
@@ -139,10 +139,10 @@
         "GitHub Actions"
       ],
       "lastCommit": {
-        "sha": "9036a85",
-        "message": "feat(v3.0.0): Living World Engine (away-time simulation, 2s parallel AlarmManager pre-arming, organic online/offline & reposts)",
-        "date": "2026-12-31T16:59:16Z",
-        "url": "https://github.com/JOTAGGE/ai-companion/commit/9036a85311feaac6782ac9de7464780f0f45e812"
+        "sha": "21d81a0",
+        "message": "v3.1.0: real server-side 24/7 autonomy obeying configured rules",
+        "date": "2026-12-31T17:31:26Z",
+        "url": "https://github.com/JOTAGGE/ai-companion/commit/21d81a0b3fe34b3aaf22a6d3e8e7ae49a5581da3"
       },
       "weight": 3
     },
